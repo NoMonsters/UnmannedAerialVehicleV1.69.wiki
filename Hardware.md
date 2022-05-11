@@ -4,7 +4,7 @@
 * UART Dbg connector (GND RX TX)
 * Gyro+ACC
 * Baro
-* ADS
+* ADC connectors
 * Voltage divider for battery voltmeter
 * Green LED
 * Red LED
